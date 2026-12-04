@@ -69,9 +69,11 @@ function isAllowedOrigin(origin, request, allowedOrigins, allowLocalNetworkOrigi
     try {
         const originUrl = new URL(origin);
         const requestUrl = new URL("http://" + request.headers.host);
+        // Same-origin requests (e.g. a phone opening http://192.168.x.x:5501/admin/) or the
+        // Live Server dev port on the same private-network host are allowed in development.
         return originUrl.origin === origin &&
             originUrl.protocol === "http:" &&
-            originUrl.port === "5500" &&
+            (originUrl.port === "5500" || originUrl.host === requestUrl.host) &&
             originUrl.hostname === requestUrl.hostname &&
             isLocalDevelopmentHostname(originUrl.hostname);
     } catch (error) {
