@@ -78,6 +78,33 @@
     }
     apiBase = apiBase.replace(/\/+$/, "");
 
+    // Fallback when the enquiry server is not available (e.g. static hosting):
+    // open WhatsApp with the visitor's details pre-filled so the lead is never lost.
+    function sendEnquiryViaWhatsApp(payload, form, status) {
+        var phones = (window.KANISHQ_CONTACT && window.KANISHQ_CONTACT.phones) || [];
+        var number = phones.length ? phones[0].tel.replace(/\D/g, "") : "917758973133";
+        var project = form.dataset.projectName || form.dataset.projectSlug || "";
+        var lines = ["New enquiry from the KanishQ Realty website"];
+        if (project) { lines.push("Property: " + project); }
+        lines.push("Name: " + (payload.fullName || ""));
+        lines.push("Phone: " + (payload.phone || ""));
+        if (payload.email) { lines.push("Email: " + payload.email); }
+        if (payload.message) { lines.push("Message: " + payload.message); }
+        var url = "https://wa.me/" + number + "?text=" + encodeURIComponent(lines.join("\n"));
+        var opened = window.open(url, "_blank", "noopener");
+        if (!opened) { window.location.href = url; }
+        if (status) {
+            status.innerHTML = "";
+            status.append("Opening WhatsApp to send your enquiry. If it did not open, ");
+            var link = document.createElement("a");
+            link.href = url; link.target = "_blank"; link.rel = "noopener";
+            link.textContent = "tap here to send it";
+            status.append(link, ".");
+            status.classList.add("is-visible");
+        }
+        form.reset();
+    }
+
     async function submitEnquiry(form, status) {
         var formData = new FormData(form);
         var projectSlug = form.dataset.projectSlug || "";
@@ -98,12 +125,23 @@
             status.classList.add("is-visible");
         }
         try {
-            var response = await fetch(apiBase + endpoint, {
-                method: "POST",
-                credentials: "include",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(payload)
-            });
+            var response;
+            try {
+                response = await fetch(apiBase + endpoint, {
+                    method: "POST",
+                    credentials: "include",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+            } catch (networkError) {
+                sendEnquiryViaWhatsApp(payload, form, status);
+                return;
+            }
+            var isJson = /application\/json/i.test(response.headers.get("content-type") || "");
+            if (!isJson && (response.status === 404 || response.status === 405 || response.status >= 500 || response.ok)) {
+                sendEnquiryViaWhatsApp(payload, form, status);
+                return;
+            }
             var result = {};
             try { result = await response.json(); } catch (error) {}
             if (!response.ok) {

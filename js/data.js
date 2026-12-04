@@ -53,19 +53,19 @@ KANISHQ_GLOBAL.KANISHQ_PEARL_PROVIDENCE = {
     description: "Pearl Providence by Chandiwala Developers offers 2, 3 and 4 BHK balcony residences across two towers on approximately 1.5 acres, with four flats per floor and four high-speed elevators.",
     priceValue: 18300000,
     priceLabel: "From ₹1.83 Cr",
-    image: "pearl-providence/hero-night.jpg",
+    image: "pearl-providence/hero-night.webp",
     gallery: [
-        "pearl-providence/hero-night.jpg",
-        "pearl-providence/exterior-day.jpg",
-        "pearl-providence/podium-evening.jpg",
-        "pearl-providence/city-view-01.jpg",
-        "pearl-providence/city-view-02.jpg",
-        "pearl-providence/city-view-03.jpg",
-        "pearl-providence/city-view-04.jpg",
-        "pearl-providence/banquet-hall.jpg",
-        "pearl-providence/gym-fitness.jpg",
-        "pearl-providence/landscaped-walk.jpg",
-        "pearl-providence/indoor-games.jpg"
+        "pearl-providence/hero-night.webp",
+        "pearl-providence/exterior-day.webp",
+        "pearl-providence/podium-evening.webp",
+        "pearl-providence/city-view-01.webp",
+        "pearl-providence/city-view-02.webp",
+        "pearl-providence/city-view-03.webp",
+        "pearl-providence/city-view-04.webp",
+        "pearl-providence/banquet-hall.webp",
+        "pearl-providence/gym-fitness.webp",
+        "pearl-providence/landscaped-walk.webp",
+        "pearl-providence/indoor-games.webp"
     ],
     configurations: [
         {
@@ -109,19 +109,19 @@ KANISHQ_GLOBAL.KANISHQ_PEARL_PROVIDENCE = {
         {
             name: "Swimming Pool",
             icon: "pool.svg",
-            image: "pearl-providence/podium-evening.jpg",
+            image: "pearl-providence/podium-evening.webp",
             alt: "Swimming pool in the residential podium render"
         },
         {
             name: "Grand Banquet Hall",
             icon: "banquet.svg",
-            image: "pearl-providence/banquet-hall.jpg",
+            image: "pearl-providence/banquet-hall.webp",
             alt: "Grand banquet hall interior"
         },
         {
             name: "Landscaped Gardens",
             icon: "garden.svg",
-            image: "pearl-providence/landscaped-walk.jpg",
+            image: "pearl-providence/landscaped-walk.webp",
             alt: "Landscaped residential walking path"
         },
         {
@@ -133,7 +133,7 @@ KANISHQ_GLOBAL.KANISHQ_PEARL_PROVIDENCE = {
         {
             name: "Gym",
             icon: "gym.svg",
-            image: "pearl-providence/gym-fitness.jpg",
+            image: "pearl-providence/gym-fitness.webp",
             alt: "Residential fitness gym"
         }
     ],
@@ -178,84 +178,84 @@ KANISHQ_GLOBAL.KANISHQ_PROPERTIES = [
         title: "2 BHK Apartment", locality: "Andheri East", city: "Mumbai",
         priceValue: 16500000, priceLabel: "₹1.65 Cr",
         beds: 2, baths: 2, area: 980, status: "Ready to move",
-        image: "property-2bhk-andheri.jpg", gallery: ["property-2bhk-andheri.jpg", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "property-3bhk-residence.jpg", "luxury-penthouse-interior.png"]
+        image: "property-2bhk-andheri.webp", gallery: ["property-2bhk-andheri.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "property-3bhk-residence.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "b2", category: "buy", mode: "sale", type: "Apartment", featured: true,
         title: "3 BHK Residence", locality: "Bandra West", city: "Mumbai",
         priceValue: 32000000, priceLabel: "₹3.20 Cr",
         beds: 3, baths: 3, area: 1350, status: "Ready to move",
-        image: "property-3bhk-residence.jpg", gallery: ["property-3bhk-residence.jpg", "property-details-luxury-interior.png", "luxury-penthouse-interior.png", "property-2bhk-andheri.jpg", "rent-premium-apartment.jpg"]
+        image: "property-3bhk-residence.webp", gallery: ["property-3bhk-residence.webp", "property-details-luxury-interior.webp", "luxury-penthouse-interior.webp", "property-2bhk-andheri.webp", "rent-premium-apartment.webp"]
     },
     {
         id: "b3", category: "buy", mode: "sale", type: "Villa", featured: true, label: "Luxury",
         title: "Luxury Villa", locality: "Juhu", city: "Mumbai",
         priceValue: 125000000, priceLabel: "₹12.50 Cr",
         beds: 5, baths: 5, area: 4200, status: "Ready to move",
-        image: "luxury-villa-juhu.jpg", gallery: ["luxury-villa-juhu.jpg", "luxury-penthouse-interior.png", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "home-hero-villa.png"]
+        image: "luxury-villa-juhu.webp", gallery: ["luxury-villa-juhu.webp", "luxury-penthouse-interior.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "home-hero-villa.webp"]
     },
     {
         id: "b4", category: "buy", mode: "sale", type: "Apartment", featured: true,
         title: "3 BHK Luxury Apartment", locality: "Andheri East", city: "Mumbai",
         priceValue: 32000000, priceLabel: "₹3.20 Cr",
         beds: 3, baths: 3, area: 1250, status: "Ready to move",
-        image: "property-details-luxury-interior.png", gallery: ["property-details-luxury-interior.png", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg", "property-2bhk-andheri.jpg", "property-3bhk-residence.jpg"]
+        image: "property-details-luxury-interior.webp", gallery: ["property-details-luxury-interior.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp", "property-2bhk-andheri.webp", "property-3bhk-residence.webp"]
     },
     {
         id: "b5", category: "buy", mode: "sale", type: "Apartment", featured: false,
         title: "2 BHK Apartment", locality: "Powai", city: "Mumbai",
         priceValue: 21000000, priceLabel: "₹2.10 Cr",
         beds: 2, baths: 2, area: 1050, status: "Under construction",
-        image: "property-3bhk-residence.jpg", gallery: ["property-3bhk-residence.jpg", "property-details-luxury-interior.png", "property-2bhk-andheri.jpg", "rent-premium-apartment.jpg", "luxury-penthouse-interior.png"]
+        image: "property-3bhk-residence.webp", gallery: ["property-3bhk-residence.webp", "property-details-luxury-interior.webp", "property-2bhk-andheri.webp", "rent-premium-apartment.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "b6", category: "buy", mode: "sale", type: "Apartment", featured: false,
         title: "1 BHK Apartment", locality: "Borivali", city: "Mumbai",
         priceValue: 9500000, priceLabel: "₹95 L",
         beds: 1, baths: 1, area: 560, status: "Ready to move",
-        image: "property-2bhk-andheri.jpg", gallery: ["property-2bhk-andheri.jpg", "property-details-luxury-interior.png", "property-3bhk-residence.jpg", "rent-premium-apartment.jpg", "luxury-penthouse-interior.png"]
+        image: "property-2bhk-andheri.webp", gallery: ["property-2bhk-andheri.webp", "property-details-luxury-interior.webp", "property-3bhk-residence.webp", "rent-premium-apartment.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "b7", category: "buy", mode: "sale", type: "Apartment", featured: false,
         title: "3 BHK Apartment", locality: "Thane", city: "Thane",
         priceValue: 14500000, priceLabel: "₹1.45 Cr",
         beds: 3, baths: 2, area: 1120, status: "Under construction",
-        image: "property-3bhk-residence.jpg", gallery: ["property-3bhk-residence.jpg", "property-details-luxury-interior.png", "property-2bhk-andheri.jpg", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg"]
+        image: "property-3bhk-residence.webp", gallery: ["property-3bhk-residence.webp", "property-details-luxury-interior.webp", "property-2bhk-andheri.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp"]
     },
     {
         id: "b8", category: "buy", mode: "sale", type: "Apartment", featured: false,
         title: "2 BHK Apartment", locality: "Navi Mumbai", city: "Navi Mumbai",
         priceValue: 11000000, priceLabel: "₹1.10 Cr",
         beds: 2, baths: 2, area: 940, status: "Ready to move",
-        image: "property-2bhk-andheri.jpg", gallery: ["property-2bhk-andheri.jpg", "property-details-luxury-interior.png", "property-3bhk-residence.jpg", "rent-premium-apartment.jpg", "luxury-penthouse-interior.png"]
+        image: "property-2bhk-andheri.webp", gallery: ["property-2bhk-andheri.webp", "property-details-luxury-interior.webp", "property-3bhk-residence.webp", "rent-premium-apartment.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "b9", category: "buy", mode: "sale", type: "Independent House", featured: false,
         title: "4 BHK Independent House", locality: "Thane", city: "Thane",
         priceValue: 38000000, priceLabel: "₹3.80 Cr",
         beds: 4, baths: 4, area: 2400, status: "Ready to move",
-        image: "home-hero-villa.png", gallery: ["home-hero-villa.png", "property-details-luxury-interior.png", "luxury-villa-juhu.jpg", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg"]
+        image: "home-hero-villa.webp", gallery: ["home-hero-villa.webp", "property-details-luxury-interior.webp", "luxury-villa-juhu.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp"]
     },
     {
         id: "b10", category: "buy", mode: "sale", type: "Penthouse", featured: false,
         title: "4 BHK Penthouse", locality: "Powai", city: "Mumbai",
         priceValue: 75000000, priceLabel: "₹7.50 Cr",
         beds: 4, baths: 4, area: 2800, status: "Ready to move",
-        image: "luxury-penthouse-interior.png", gallery: ["luxury-penthouse-interior.png", "property-details-luxury-interior.png", "property-3bhk-residence.jpg", "rent-premium-apartment.jpg", "property-2bhk-andheri.jpg"]
+        image: "luxury-penthouse-interior.webp", gallery: ["luxury-penthouse-interior.webp", "property-details-luxury-interior.webp", "property-3bhk-residence.webp", "rent-premium-apartment.webp", "property-2bhk-andheri.webp"]
     },
     {
         id: "b11", category: "buy", mode: "sale", type: "Villa", featured: false,
         title: "4 BHK Villa", locality: "Borivali", city: "Mumbai",
         priceValue: 52000000, priceLabel: "₹5.20 Cr",
         beds: 4, baths: 4, area: 3100, status: "Under construction",
-        image: "luxury-villa-juhu.jpg", gallery: ["luxury-villa-juhu.jpg", "property-details-luxury-interior.png", "home-hero-villa.png", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg"]
+        image: "luxury-villa-juhu.webp", gallery: ["luxury-villa-juhu.webp", "property-details-luxury-interior.webp", "home-hero-villa.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp"]
     },
     {
         id: "b12", category: "buy", mode: "sale", type: "Apartment", featured: false,
         title: "3 BHK Apartment", locality: "Bandra West", city: "Mumbai",
         priceValue: 48000000, priceLabel: "₹4.80 Cr",
         beds: 3, baths: 3, area: 1500, status: "Ready to move",
-        image: "property-3bhk-residence.jpg", gallery: ["property-3bhk-residence.jpg", "property-details-luxury-interior.png", "property-2bhk-andheri.jpg", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg"]
+        image: "property-3bhk-residence.webp", gallery: ["property-3bhk-residence.webp", "property-details-luxury-interior.webp", "property-2bhk-andheri.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp"]
     },
     KANISHQ_GLOBAL.KANISHQ_PEARL_PROVIDENCE,
 
@@ -265,56 +265,56 @@ KANISHQ_GLOBAL.KANISHQ_PROPERTIES = [
         title: "1 BHK Apartment", locality: "Goregaon", city: "Mumbai",
         priceValue: 35000, priceLabel: "₹35,000/mo",
         beds: 1, baths: 1, area: 620, furnished: "Furnished", availability: "Immediate",
-        image: "property-details-luxury-interior.png", gallery: ["property-details-luxury-interior.png", "rent-premium-apartment.jpg", "property-2bhk-andheri.jpg", "luxury-penthouse-interior.png", "property-3bhk-residence.jpg"]
+        image: "property-details-luxury-interior.webp", gallery: ["property-details-luxury-interior.webp", "rent-premium-apartment.webp", "property-2bhk-andheri.webp", "luxury-penthouse-interior.webp", "property-3bhk-residence.webp"]
     },
     {
         id: "r2", category: "rent", mode: "rent", type: "Apartment", featured: false,
         title: "2 BHK Flat", locality: "Andheri East", city: "Mumbai",
         priceValue: 55000, priceLabel: "₹55,000/mo",
         beds: 2, baths: 2, area: 950, furnished: "Semi-furnished", availability: "Within 30 days",
-        image: "rent-premium-apartment.jpg", gallery: ["rent-premium-apartment.jpg", "property-details-luxury-interior.png", "property-3bhk-residence.jpg", "luxury-penthouse-interior.png", "property-2bhk-andheri.jpg"]
+        image: "rent-premium-apartment.webp", gallery: ["rent-premium-apartment.webp", "property-details-luxury-interior.webp", "property-3bhk-residence.webp", "luxury-penthouse-interior.webp", "property-2bhk-andheri.webp"]
     },
     {
         id: "r3", category: "rent", mode: "rent", type: "Apartment", featured: false,
         title: "3 BHK Apartment", locality: "Malad West", city: "Mumbai",
         priceValue: 80000, priceLabel: "₹80,000/mo",
         beds: 3, baths: 3, area: 1300, furnished: "Furnished", availability: "Immediate",
-        image: "property-3bhk-residence.jpg", gallery: ["property-3bhk-residence.jpg", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "property-2bhk-andheri.jpg", "luxury-penthouse-interior.png"]
+        image: "property-3bhk-residence.webp", gallery: ["property-3bhk-residence.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "property-2bhk-andheri.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "r4", category: "rent", mode: "rent", type: "Commercial Space", featured: false,
         title: "Commercial Space", locality: "Vile Parle", city: "Mumbai",
         priceValue: 250000, priceLabel: "₹2.50 L/mo",
         beds: 0, baths: 2, area: 1800, furnished: "Unfurnished", availability: "Next month",
-        image: "commercial-office-building.jpg", gallery: ["commercial-office-building.jpg", "office-3", "cowork-1", "shop-1", "office-2"]
+        image: "commercial-office-building.webp", gallery: ["commercial-office-building.webp", "office-3", "cowork-1", "shop-1", "office-2"]
     },
     {
         id: "r5", category: "rent", mode: "rent", type: "Apartment", featured: false,
         title: "2 BHK Apartment", locality: "Powai", city: "Mumbai",
         priceValue: 62000, priceLabel: "₹62,000/mo",
         beds: 2, baths: 2, area: 1050, furnished: "Semi-furnished", availability: "Immediate",
-        image: "property-2bhk-andheri.jpg", gallery: ["property-2bhk-andheri.jpg", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "property-3bhk-residence.jpg", "luxury-penthouse-interior.png"]
+        image: "property-2bhk-andheri.webp", gallery: ["property-2bhk-andheri.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "property-3bhk-residence.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "r6", category: "rent", mode: "rent", type: "Apartment", featured: false,
         title: "1 BHK Apartment", locality: "Thane", city: "Thane",
         priceValue: 22000, priceLabel: "₹22,000/mo",
         beds: 1, baths: 1, area: 540, furnished: "Unfurnished", availability: "Within 30 days",
-        image: "property-3bhk-residence.jpg", gallery: ["property-3bhk-residence.jpg", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "property-2bhk-andheri.jpg", "luxury-penthouse-interior.png"]
+        image: "property-3bhk-residence.webp", gallery: ["property-3bhk-residence.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "property-2bhk-andheri.webp", "luxury-penthouse-interior.webp"]
     },
     {
         id: "r7", category: "rent", mode: "rent", type: "Apartment", featured: false,
         title: "3 BHK Apartment", locality: "Bandra West", city: "Mumbai",
         priceValue: 120000, priceLabel: "₹1.20 L/mo",
         beds: 3, baths: 3, area: 1450, furnished: "Furnished", availability: "Next month",
-        image: "rent-premium-apartment.jpg", gallery: ["rent-premium-apartment.jpg", "property-details-luxury-interior.png", "luxury-penthouse-interior.png", "property-3bhk-residence.jpg", "property-2bhk-andheri.jpg"]
+        image: "rent-premium-apartment.webp", gallery: ["rent-premium-apartment.webp", "property-details-luxury-interior.webp", "luxury-penthouse-interior.webp", "property-3bhk-residence.webp", "property-2bhk-andheri.webp"]
     },
     {
         id: "r8", category: "rent", mode: "rent", type: "Apartment", featured: false,
         title: "2 BHK Apartment", locality: "Navi Mumbai", city: "Navi Mumbai",
         priceValue: 38000, priceLabel: "₹38,000/mo",
         beds: 2, baths: 2, area: 900, furnished: "Semi-furnished", availability: "Immediate",
-        image: "property-2bhk-andheri.jpg", gallery: ["property-2bhk-andheri.jpg", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "property-3bhk-residence.jpg", "luxury-penthouse-interior.png"]
+        image: "property-2bhk-andheri.webp", gallery: ["property-2bhk-andheri.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "property-3bhk-residence.webp", "luxury-penthouse-interior.webp"]
     },
 
     /* ---------- LUXURY ---------- */
@@ -323,42 +323,42 @@ KANISHQ_GLOBAL.KANISHQ_PROPERTIES = [
         title: "Sea View Penthouse", locality: "Worli", city: "Mumbai",
         priceValue: 250000000, priceLabel: "₹25.00 Cr",
         beds: 4, baths: 5, area: 4800, status: "Ready to move",
-        image: "luxury-penthouse-interior.png", gallery: ["luxury-penthouse-interior.png", "property-details-luxury-interior.png", "rent-premium-apartment.jpg", "luxury-villa-juhu.jpg", "home-hero-villa.png"]
+        image: "luxury-penthouse-interior.webp", gallery: ["luxury-penthouse-interior.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp", "luxury-villa-juhu.webp", "home-hero-villa.webp"]
     },
     {
         id: "l2", category: "luxury", mode: "sale", type: "Villa", featured: true, label: "Luxury",
         title: "Luxury Villa", locality: "Juhu", city: "Mumbai",
         priceValue: 180000000, priceLabel: "₹18.00 Cr",
         beds: 5, baths: 6, area: 5200, status: "Ready to move",
-        image: "luxury-villa-juhu.jpg", gallery: ["luxury-villa-juhu.jpg", "luxury-penthouse-interior.png", "property-details-luxury-interior.png", "home-hero-villa.png", "rent-premium-apartment.jpg"]
+        image: "luxury-villa-juhu.webp", gallery: ["luxury-villa-juhu.webp", "luxury-penthouse-interior.webp", "property-details-luxury-interior.webp", "home-hero-villa.webp", "rent-premium-apartment.webp"]
     },
     {
         id: "l3", category: "luxury", mode: "sale", type: "Penthouse", featured: true, label: "Luxury",
         title: "Sky Villa", locality: "Bandra", city: "Mumbai",
         priceValue: 320000000, priceLabel: "₹32.00 Cr",
         beds: 5, baths: 6, area: 6000, status: "Under construction",
-        image: "rent-premium-apartment.jpg", gallery: ["rent-premium-apartment.jpg", "luxury-penthouse-interior.png", "property-details-luxury-interior.png", "luxury-villa-juhu.jpg", "home-hero-villa.png"]
+        image: "rent-premium-apartment.webp", gallery: ["rent-premium-apartment.webp", "luxury-penthouse-interior.webp", "property-details-luxury-interior.webp", "luxury-villa-juhu.webp", "home-hero-villa.webp"]
     },
     {
         id: "l4", category: "luxury", mode: "sale", type: "Premium Residence", featured: false, label: "Luxury",
         title: "Premium Residence", locality: "Powai", city: "Mumbai",
         priceValue: 98000000, priceLabel: "₹9.80 Cr",
         beds: 4, baths: 4, area: 3300, status: "Ready to move",
-        image: "property-details-luxury-interior.png", gallery: ["property-details-luxury-interior.png", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg", "luxury-villa-juhu.jpg", "property-2bhk-andheri.jpg"]
+        image: "property-details-luxury-interior.webp", gallery: ["property-details-luxury-interior.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp", "luxury-villa-juhu.webp", "property-2bhk-andheri.webp"]
     },
     {
         id: "l5", category: "luxury", mode: "sale", type: "High-end Apartment", featured: false, label: "Luxury",
         title: "High-end Apartment", locality: "Worli", city: "Mumbai",
         priceValue: 145000000, priceLabel: "₹14.50 Cr",
         beds: 4, baths: 4, area: 3000, status: "Ready to move",
-        image: "property-2bhk-andheri.jpg", gallery: ["property-2bhk-andheri.jpg", "property-details-luxury-interior.png", "luxury-penthouse-interior.png", "rent-premium-apartment.jpg", "property-3bhk-residence.jpg"]
+        image: "property-2bhk-andheri.webp", gallery: ["property-2bhk-andheri.webp", "property-details-luxury-interior.webp", "luxury-penthouse-interior.webp", "rent-premium-apartment.webp", "property-3bhk-residence.webp"]
     },
     {
         id: "l6", category: "luxury", mode: "sale", type: "Villa", featured: false, label: "Luxury",
         title: "Garden Villa", locality: "Juhu", city: "Mumbai",
         priceValue: 220000000, priceLabel: "₹22.00 Cr",
         beds: 6, baths: 6, area: 6400, status: "Ready to move",
-        image: "home-hero-villa.png", gallery: ["home-hero-villa.png", "luxury-villa-juhu.jpg", "luxury-penthouse-interior.png", "property-details-luxury-interior.png", "rent-premium-apartment.jpg"]
+        image: "home-hero-villa.webp", gallery: ["home-hero-villa.webp", "luxury-villa-juhu.webp", "luxury-penthouse-interior.webp", "property-details-luxury-interior.webp", "rent-premium-apartment.webp"]
     },
 
     /* ---------- COMMERCIAL ---------- */
@@ -367,7 +367,7 @@ KANISHQ_GLOBAL.KANISHQ_PROPERTIES = [
         title: "Office Space", locality: "BKC", city: "Mumbai",
         priceValue: 45000000, priceLabel: "₹4.50 Cr",
         beds: 0, baths: 2, area: 1500, availability: "Immediate", zone: "Business District — Tower A",
-        image: "commercial-office-building.jpg", gallery: ["commercial-office-building.jpg", "office-1", "office-3", "cowork-1", "shop-1"]
+        image: "commercial-office-building.webp", gallery: ["commercial-office-building.webp", "office-1", "office-3", "cowork-1", "shop-1"]
     },
     {
         id: "c2", category: "commercial", mode: "sale", type: "Retail Shop", featured: false,
@@ -381,7 +381,7 @@ KANISHQ_GLOBAL.KANISHQ_PROPERTIES = [
         title: "Commercial Floor", locality: "Lower Parel", city: "Mumbai",
         priceValue: 90000000, priceLabel: "₹9.00 Cr",
         beds: 0, baths: 4, area: 4200, availability: "Within 30 days", zone: "Mill-compound zone",
-        image: "commercial-office-building.jpg", gallery: ["commercial-office-building.jpg", "office-1", "office-3", "cowork-1", "shop-2"]
+        image: "commercial-office-building.webp", gallery: ["commercial-office-building.webp", "office-1", "office-3", "cowork-1", "shop-2"]
     },
     {
         id: "c4", category: "commercial", mode: "rent", type: "Showroom", featured: false,
@@ -402,7 +402,7 @@ KANISHQ_GLOBAL.KANISHQ_PROPERTIES = [
         title: "Office Space", locality: "Thane", city: "Thane",
         priceValue: 85000, priceLabel: "₹85,000/mo",
         beds: 0, baths: 2, area: 1100, availability: "Within 30 days", zone: "Industrial-estate zone",
-        image: "commercial-office-building.jpg", gallery: ["commercial-office-building.jpg", "office-1", "cowork-1", "office-2", "shop-1"]
+        image: "commercial-office-building.webp", gallery: ["commercial-office-building.webp", "office-1", "cowork-1", "office-2", "shop-1"]
     }
 ];
 

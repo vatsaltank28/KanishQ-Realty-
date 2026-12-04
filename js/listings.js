@@ -24,7 +24,7 @@
             .replace(/"/g, "&quot;");
     }
 
-    // Names that already have an extension (e.g. "luxury-villa-juhu.jpg") are used as they are.
+    // Names that already have an extension (e.g. "luxury-villa-juhu.webp") are used as they are.
     // Names without one are the illustration files (.svg).
     function imagePath(name) {
         var imageName = String(name || "");
@@ -34,21 +34,23 @@
     }
 
     var MOBILE_IMAGE_VARIANTS = {
-        "commercial-office-building.jpg": "commercial-office-building-mobile.webp",
-        "home-hero-villa.png": "home-hero-villa-mobile.webp",
-        "luxury-penthouse-interior.png": "luxury-penthouse-interior-mobile.webp",
-        "luxury-villa-juhu.jpg": "luxury-villa-juhu-mobile.webp",
-        "mumbai-skyline.png": "mumbai-skyline-mobile.webp",
-        "property-2bhk-andheri.jpg": "property-2bhk-andheri-mobile.webp",
-        "property-3bhk-residence.jpg": "property-3bhk-residence-mobile.webp",
-        "property-details-luxury-interior.png": "property-details-luxury-interior-mobile.webp",
-        "rent-premium-apartment.jpg": "rent-premium-apartment-mobile.webp",
-        "pearl-providence/hero-night.jpg": "pearl-providence/hero-night-mobile.jpg"
+        "commercial-office-building.webp": "commercial-office-building-mobile.webp",
+        "home-hero-villa.webp": "home-hero-villa-mobile.webp",
+        "luxury-penthouse-interior.webp": "luxury-penthouse-interior-mobile.webp",
+        "luxury-villa-juhu.webp": "luxury-villa-juhu-mobile.webp",
+        "mumbai-skyline.webp": "mumbai-skyline-mobile.webp",
+        "property-2bhk-andheri.webp": "property-2bhk-andheri-mobile.webp",
+        "property-3bhk-residence.webp": "property-3bhk-residence-mobile.webp",
+        "property-details-luxury-interior.webp": "property-details-luxury-interior-mobile.webp",
+        "rent-premium-apartment.webp": "rent-premium-apartment-mobile.webp",
+        "pearl-providence/hero-night.webp": "pearl-providence/hero-night-mobile.webp"
     };
 
     function mobileImagePath(name) {
         var imageName = String(name || "").replace(/^assets\/images\//, "");
-        var variant = MOBILE_IMAGE_VARIANTS[imageName];
+        // CMS records may still use the original .jpg/.png names; match their .webp entries too.
+        var variant = MOBILE_IMAGE_VARIANTS[imageName] ||
+            MOBILE_IMAGE_VARIANTS[imageName.replace(/\.(jpe?g|png)$/i, ".webp")];
         return variant ? "assets/images/" + variant : "";
     }
 
