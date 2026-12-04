@@ -1,0 +1,642 @@
+.pearl-page {
+    overflow: clip;
+    color: var(--color-silver);
+}
+
+.pearl-page [id] {
+    scroll-margin-top: 92px;
+}
+
+.pearl-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    padding-block: 12px;
+    color: rgba(207, 217, 227, 0.78);
+    font-size: 0.82rem;
+}
+
+.pearl-breadcrumb a:hover {
+    color: var(--color-orange-light);
+}
+
+.pearl-hero {
+    position: relative;
+    display: grid;
+    min-height: min(78svh, 760px);
+    overflow: hidden;
+    isolation: isolate;
+    align-items: end;
+    background: #101f30;
+}
+
+.pearl-hero::after {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    content: "";
+    background:
+        linear-gradient(90deg, rgba(7, 17, 29, 0.86) 0%, rgba(7, 17, 29, 0.54) 45%, rgba(7, 17, 29, 0.12) 100%),
+        linear-gradient(0deg, rgba(7, 17, 29, 0.84) 0%, rgba(7, 17, 29, 0.06) 74%);
+}
+
+.pearl-hero-image {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    display: block;
+}
+
+.pearl-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+}
+
+.pearl-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-block: clamp(72px, 11vw, 142px) 64px;
+}
+
+.pearl-eyebrow {
+    margin-bottom: 12px;
+    color: #ffc184;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+}
+
+.pearl-hero h1 {
+    max-width: 900px;
+    margin-bottom: 12px;
+    font-size: clamp(2.7rem, 7.3vw, 6rem);
+    letter-spacing: -0.035em;
+    line-height: 1.04;
+    text-wrap: balance;
+}
+
+.pearl-hero-subtitle {
+    margin-bottom: 8px;
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: clamp(1.15rem, 2.4vw, 1.7rem);
+    font-weight: 600;
+}
+
+.pearl-hero-address {
+    margin-bottom: 24px;
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.84);
+}
+
+.pearl-hero-actions,
+.pearl-contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pearl-section-heading {
+    max-width: 800px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+.pearl-section-heading p:last-child {
+    margin: 12px 0 0;
+    color: rgba(207, 217, 227, 0.83);
+}
+
+.pearl-fact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.pearl-fact-card,
+.pearl-config-card,
+.pearl-amenity-card,
+.pearl-connectivity-card,
+.pearl-details-grid > div {
+    min-width: 0;
+    border: 1px solid rgba(220, 231, 241, 0.16);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.055);
+    box-shadow: var(--shadow-soft);
+}
+
+.pearl-fact-card {
+    padding: 22px 18px;
+    text-align: center;
+}
+
+.pearl-fact-card strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #ffc184;
+    font-family: var(--font-heading);
+    font-size: clamp(1.15rem, 2vw, 1.65rem);
+}
+
+.pearl-fact-card span {
+    font-size: 0.88rem;
+}
+
+.pearl-residences {
+    background: linear-gradient(180deg, rgba(9, 20, 33, 0.2), rgba(9, 20, 33, 0.58));
+}
+
+.pearl-config-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 18px;
+}
+
+.pearl-config-card {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(20px, 3vw, 30px);
+    background: rgba(255, 255, 255, 0.075);
+    backdrop-filter: blur(12px);
+}
+
+.pearl-config-card h3 {
+    margin-bottom: 6px;
+    font-size: 1.4rem;
+}
+
+.pearl-config-card > p {
+    margin-bottom: 18px;
+    color: rgba(207, 217, 227, 0.78);
+}
+
+.pearl-size-list {
+    display: grid;
+    gap: 8px;
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.pearl-size-list li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(220, 231, 241, 0.12);
+}
+
+.pearl-size-list li span:last-child {
+    color: #ffc184;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.pearl-starting-price {
+    margin-top: auto;
+    margin-bottom: 18px;
+    padding: 14px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 162, 77, 0.1);
+}
+
+.pearl-starting-price span,
+.pearl-starting-price small {
+    display: block;
+    color: rgba(207, 217, 227, 0.8);
+    font-size: 0.8rem;
+}
+
+.pearl-starting-price strong {
+    display: block;
+    margin: 3px 0;
+    color: #ffc184;
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+}
+
+.pearl-config-card .btn {
+    width: 100%;
+}
+
+.pearl-amenity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.pearl-amenity-card {
+    overflow: hidden;
+}
+
+.pearl-amenity-visual {
+    position: relative;
+    display: grid;
+    min-height: 150px;
+    aspect-ratio: 16 / 9;
+    place-items: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a344c, #0d1d2e);
+}
+
+.pearl-amenity-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pearl-amenity-visual img.pearl-amenity-icon {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    width: 34px;
+    height: 34px;
+    padding: 7px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 50%;
+    background: rgba(14, 28, 44, 0.78);
+    object-fit: contain;
+}
+
+.pearl-amenity-placeholder {
+    width: 38px;
+    height: 38px;
+    opacity: 0.9;
+}
+
+.pearl-amenity-card h3 {
+    margin: 0;
+    padding: 14px 16px 16px;
+    font-size: 1rem;
+}
+
+.pearl-gallery-section {
+    background: rgba(9, 20, 33, 0.32);
+}
+
+.pearl-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 190px;
+    gap: 12px;
+}
+
+.pearl-gallery-grid button {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-md);
+    background: #112236;
+    text-align: left;
+}
+
+.pearl-gallery-grid button:focus-visible {
+    outline: 2px solid #ffc184;
+    outline-offset: 3px;
+}
+
+.pearl-gallery-grid button:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.pearl-gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.pearl-gallery-grid button:hover img {
+    transform: scale(1.04);
+}
+
+.pearl-gallery-caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 24px 12px 10px;
+    color: #fff;
+    background: linear-gradient(transparent, rgba(5, 13, 23, 0.84));
+    font-size: 0.8rem;
+}
+
+.pearl-document-layout,
+.pearl-location-layout,
+.pearl-enquiry-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(280px, 0.75fr);
+    gap: 22px;
+    align-items: stretch;
+}
+
+.pearl-pdf-frame,
+.pearl-map-frame {
+    min-width: 0;
+    min-height: 440px;
+    overflow: hidden;
+    border: 1px solid rgba(220, 231, 241, 0.18);
+    border-radius: var(--radius-lg);
+    background: #fff;
+    box-shadow: var(--shadow-soft);
+}
+
+.pearl-pdf-frame iframe,
+.pearl-map-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 440px;
+    border: 0;
+}
+
+.pearl-document-card,
+.pearl-address-card,
+.pearl-enquiry-card {
+    padding: clamp(20px, 3vw, 30px);
+}
+
+.pearl-document-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.pearl-document-card h3,
+.pearl-address-card h3 {
+    margin: 0;
+}
+
+.pearl-document-card p {
+    margin: 0 0 4px;
+}
+
+.pearl-document-card .btn {
+    width: 100%;
+}
+
+.pearl-document-icon,
+.pearl-address-pin {
+    color: #ffc184;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.pearl-document-link {
+    margin-top: 4px;
+    color: #ffc184;
+    font-weight: 600;
+}
+
+.pearl-address-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 14px;
+}
+
+.pearl-address-card p {
+    margin: 0;
+}
+
+.pearl-address-card .btn {
+    width: 100%;
+    text-align: center;
+}
+
+.pearl-connectivity {
+    background: linear-gradient(180deg, rgba(9, 20, 33, 0.45), rgba(9, 20, 33, 0.14));
+}
+
+.pearl-connectivity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.pearl-connectivity-card {
+    padding: 20px;
+}
+
+.pearl-connectivity-card span {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffc184;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.pearl-connectivity-card strong {
+    color: #fff;
+    font-weight: 600;
+}
+
+.pearl-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+}
+
+.pearl-details-grid > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 16px 18px;
+}
+
+.pearl-details-grid dt {
+    color: rgba(207, 217, 227, 0.74);
+}
+
+.pearl-details-grid dd {
+    margin: 0;
+    color: #fff;
+    font-weight: 600;
+    text-align: right;
+}
+
+.pearl-enquiry {
+    background: linear-gradient(160deg, rgba(9, 20, 33, 0.56), rgba(27, 49, 73, 0.3));
+}
+
+.pearl-enquiry-layout {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: start;
+}
+
+.pearl-enquiry-copy {
+    padding-block: 10px;
+}
+
+.pearl-enquiry-copy h2 {
+    margin-bottom: 14px;
+}
+
+.pearl-contact-actions {
+    margin: 24px 0;
+}
+
+.pearl-form-disclaimer,
+.pearl-optional {
+    color: rgba(207, 217, 227, 0.72);
+    font-size: 0.82rem;
+}
+
+.pearl-enquiry-card .form-field {
+    margin-bottom: 14px;
+}
+
+.pearl-enquiry-card .pearl-submit {
+    width: 100%;
+}
+
+.pearl-enquiry-card .form-status {
+    margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+    .pearl-config-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pearl-fact-grid,
+    .pearl-connectivity-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pearl-document-layout,
+    .pearl-location-layout,
+    .pearl-enquiry-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .pearl-pdf-frame,
+    .pearl-pdf-frame iframe {
+        min-height: 390px;
+    }
+}
+
+@media (max-width: 600px) {
+    .pearl-page [id] {
+        scroll-margin-top: 76px;
+    }
+
+    .pearl-breadcrumb {
+        font-size: 0.8rem;
+    }
+
+    .pearl-hero {
+        min-height: 610px;
+        min-height: min(78svh, 700px);
+    }
+
+    .pearl-hero::after {
+        background:
+            linear-gradient(0deg, rgba(7, 17, 29, 0.9) 0%, rgba(7, 17, 29, 0.54) 58%, rgba(7, 17, 29, 0.18) 100%);
+    }
+
+    .pearl-hero-image img {
+        object-position: center 35%;
+    }
+
+    .pearl-hero-content {
+        padding-block: 54px 34px;
+    }
+
+    .pearl-hero h1 {
+        font-size: clamp(2.35rem, 11vw, 3.5rem);
+    }
+
+    .pearl-hero-actions .btn {
+        flex: 1 1 calc(50% - 8px);
+        min-width: 0;
+        padding-inline: 12px;
+        font-size: 0.82rem;
+    }
+
+    .pearl-section-heading {
+        margin-bottom: 24px;
+        text-align: left;
+    }
+
+    .pearl-fact-grid {
+        gap: 9px;
+    }
+
+    .pearl-fact-card {
+        padding: 16px 10px;
+    }
+
+    .pearl-fact-card span {
+        font-size: 0.8rem;
+    }
+
+    .pearl-config-grid,
+    .pearl-amenity-grid,
+    .pearl-connectivity-grid,
+    .pearl-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pearl-config-card {
+        padding: 20px;
+    }
+
+    .pearl-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 150px;
+        gap: 8px;
+    }
+
+    .pearl-gallery-grid button:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .pearl-gallery-grid figcaption {
+        font-size: 0.8rem;
+    }
+
+    .pearl-pdf-frame,
+    .pearl-pdf-frame iframe {
+        min-height: 320px;
+    }
+
+    .pearl-map-frame,
+    .pearl-map-frame iframe {
+        min-height: 300px;
+    }
+
+    .pearl-details-grid > div {
+        padding: 13px 14px;
+        font-size: 0.86rem;
+    }
+
+    .pearl-enquiry-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .pearl-hero-actions .btn {
+        flex-basis: 100%;
+    }
+
+    .pearl-fact-card strong {
+        font-size: 1rem;
+    }
+}

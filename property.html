@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details — KanishQ Realty</title>
+    <meta name="description" content="Property details: gallery, overview, amenities, location, floor plan and enquiry.">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/kanishq-mark.svg">
+
+    <!-- Fonts: Montserrat (headings) + Inter (body). Falls back to system fonts if offline. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/interactive-effects.css">
+    <link rel="stylesheet" href="css/floorplan-gate.css">
+    <link rel="stylesheet" href="css/cms-project.css">
+</head>
+<body>
+
+    <!-- ================= SITE HEADER ================= -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <!-- Brand / logo -->
+            <a class="brand" href="index.html" aria-label="KanishQ Realty — home">
+                <img src="assets/logo/kanishq-mark.svg" alt="" width="42" height="42">
+                <span class="brand-text">
+                    <span class="brand-name">KANISHQ</span>
+                    <span class="brand-sub">REALTY</span>
+                </span>
+            </a>
+
+            <!-- Mobile menu button -->
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-menu">☰</button>
+
+            <!-- Navigation -->
+            <nav class="main-navigation" id="main-menu" aria-label="Main navigation">
+                <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="luxury.html">Luxury</a></li>
+                        <li><a href="commercial.html">Commercial</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary btn-small" href="contact.html">Enquire</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="property-root">
+        <div class="container">
+
+            <p class="demo-note" style="margin-top:24px"><a href="index.html">Home</a> / <a href="buy.html">Properties</a> / Property details</p>
+            <p class="form-status" id="property-notice" hidden></p>
+
+            <!-- ================= TOP: GALLERY + KEY INFO ================= -->
+            <section class="detail-top">
+
+                <!-- Left column: main image and thumbnails -->
+                <div>
+                    <div class="gallery-main">
+                        <picture class="responsive-image">
+                            <source data-mobile-image media="(max-width: 767px)" srcset="assets/images/property-details-luxury-interior-mobile.webp">
+                            <img id="main-image" src="assets/images/property-details-luxury-interior.png" alt="Luxury apartment living room with floor-to-ceiling glass and skyline view">
+                        </picture>
+                        <button type="button" class="fav-btn" data-fav="" id="detail-fav" aria-label="Save to favourites">♡</button>
+                    </div>
+                    <div class="thumb-strip" id="thumb-strip"></div>
+                </div>
+
+                <!-- Right column: title, price, facts, actions -->
+                <div class="detail-info glass">
+                    <span class="eyebrow" id="prop-type-label">Property</span>
+                    <h1 id="prop-title" style="font-size:clamp(1.5rem,3vw,2.1rem)">Property title</h1>
+                    <p id="prop-location">📍 Location</p>
+                    <div class="detail-price" id="prop-price">₹ —</div>
+                    <div class="detail-facts" id="prop-facts"></div>
+
+                    <div class="detail-actions">
+                        <a class="btn btn-primary" href="#enquiry-form">Enquire Now</a>
+                        <a class="btn btn-whatsapp" href="https://wa.me/917758973133" target="_blank" rel="noopener" data-whatsapp-property>💬 WhatsApp</a>
+                    </div>
+                    <p class="demo-note" id="property-disclaimer" style="margin-top:16px">Sample listing — details are illustrative and not verified inventory.</p>
+                </div>
+            </section>
+
+            <!-- ================= TABS ================= -->
+            <div class="tab-bar" id="tab-bar" role="tablist" aria-label="Property sections">
+                <button type="button" class="chip is-active" data-tab-target="panel-overview">Overview</button>
+                <button type="button" class="chip" data-tab-target="panel-amenities">Amenities</button>
+                <button type="button" class="chip" data-tab-target="panel-location">Location</button>
+                <button type="button" class="chip" data-tab-target="panel-floorplan">Floor Plan</button>
+                <button type="button" class="chip" data-tab-target="panel-gallery">Gallery</button>
+            </div>
+
+            <div class="detail-lower">
+
+                <!-- Left: content sections -->
+                <div>
+                    <section class="tab-panel glass" id="panel-overview">
+                        <h2>Property Overview</h2>
+                        <p id="prop-description"></p>
+                        <div class="spec-grid" id="spec-grid"></div>
+                    </section>
+
+                    <section class="tab-panel glass" id="panel-amenities">
+                        <h2>Amenities</h2>
+                        <p class="demo-note">Sample amenity list — confirm with the developer or owner.</p>
+                        <div class="amenity-grid" id="amenity-grid"></div>
+                    </section>
+
+                    <section class="tab-panel glass" id="panel-location">
+                        <h2>Location</h2>
+                        <!-- Map integration slot: replace this block with an embedded map later -->
+                        <div class="map-placeholder">
+                            <div>
+                                <div style="font-size:2rem" aria-hidden="true">🗺️</div>
+                                <p id="map-text">Map integration slot</p>
+                                <span class="placeholder-tag">Map placeholder</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="tab-panel glass" id="panel-floorplan">
+                        <h2>Floor Plan</h2>
+                        <div id="property-floorplan-gate" data-floorplan-gate></div>
+                    </section>
+
+                    <section class="tab-panel glass" id="panel-gallery">
+                        <h2>Gallery</h2>
+                        <div class="gallery-grid" id="gallery-grid"></div>
+                    </section>
+                </div>
+
+                <!-- Right: enquiry panel -->
+                <aside class="enquiry-panel glass" id="enquiry-form">
+                    <h2 style="font-size:1.3rem">Enquire About This Property</h2>
+                    <form data-validate novalidate>
+                <div class="form-field">
+                    <label for="pe-name">Full Name</label>
+                    <input class="input" type="text" id="pe-name" name="fullName" placeholder="Your full name" autocomplete="name" required>
+                    <span class="field-error" id="pe-name-error" role="alert"></span>
+                </div>
+                <div class="form-field">
+                    <label for="pe-phone">Phone Number</label>
+                    <input class="input" type="tel" id="pe-phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" required>
+                    <span class="field-error" id="pe-phone-error" role="alert"></span>
+                </div>
+                <div class="form-field">
+                    <label for="pe-email">Email <span style="opacity:.6">(optional)</span></label>
+                    <input class="input" type="email" id="pe-email" name="email" placeholder="you@example.com" autocomplete="email">
+                    <span class="field-error" id="pe-email-error" role="alert"></span>
+                </div>
+                <div class="form-field">
+                    <label for="enquiry-message">Your Message</label>
+                    <textarea class="input" id="enquiry-message" name="message" rows="4" placeholder="Tell us what you are looking for" required></textarea>
+                    <span class="field-error" id="enquiry-message-error" role="alert"></span>
+                </div>
+                <div class="form-field">
+                    <label class="check-row" for="pe-consent">
+                        <input type="checkbox" id="pe-consent" name="consent" required>
+                        <span class="consent-note">I agree to be contacted by KanishQ Realty about my enquiry.</span>
+                    </label>
+                    <span class="field-error" id="pe-consent-error" role="alert"></span>
+                </div>
+                        <button class="btn btn-primary" type="submit" style="width:100%">Submit Enquiry &rarr;</button>
+                        <div class="form-status" role="status"></div>
+                    </form>
+                </aside>
+            </div>
+
+            <!-- ================= RELATED LISTINGS ================= -->
+            <section class="section related-listings">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">You may also like</span>
+                        <h2>Related Listings</h2>
+                    </div>
+                </div>
+                <div class="property-grid" id="related-grid"></div>
+            </section>
+
+        </div>
+
+        <!-- Lightbox for gallery images -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-label="Photo viewer" aria-modal="true">
+            <button type="button" class="lightbox-close" aria-label="Close photo">✕</button>
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Enlarged property photo">
+        </div>
+
+    </main>
+
+    <!-- ================= SITE FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <section class="footer-brand">
+                    <a class="brand footer-logo" href="index.html" aria-label="KanishQ Realty home">
+                        <img src="assets/logo/kanishq-mark.svg" alt="" width="42" height="42">
+                        <span class="brand-text">
+                            <span class="brand-name">KANISHQ</span>
+                            <span class="brand-sub">REALTY</span>
+                        </span>
+                    </a>
+                    <p class="footer-description">A Mumbai real-estate consultancy for premium properties and honest guidance.</p>
+                    <nav class="footer-categories" aria-label="Property categories">
+                        <a class="footer-category" href="buy.html" aria-label="Buy properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg>
+                            <span>Buy</span>
+                        </a>
+                        <a class="footer-category" href="rent.html" aria-label="Rent properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7.5" cy="15.5" r="4.25"/><path d="m10.5 12.5 8-8 2.5 2.5-2.5 2.5 2 2-2 2-2-2-4.5 4.5"/></svg>
+                            <span>Rent</span>
+                        </a>
+                        <a class="footer-category" href="luxury.html" aria-label="Luxury properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 8 3.5-4h11L21 8l-9 12L3 8ZM3 8h18M10 4 8.5 8 12 20l3.5-12L14 4"/></svg>
+                            <span>Luxury</span>
+                        </a>
+                        <a class="footer-category" href="commercial.html" aria-label="Commercial properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5l8-2v18M12 9h8v12M2 21h20M7 7h2M7 11h2M7 15h2M15 12h2M15 16h2"/></svg>
+                            <span>Commercial</span>
+                        </a>
+                    </nav>
+                </section>
+
+                <nav class="footer-column" aria-label="Explore">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="buy.html">Buy Properties</a></li>
+                        <li><a href="rent.html">Rent Properties</a></li>
+                        <li><a href="luxury.html">Luxury Properties</a></li>
+                        <li><a href="commercial.html">Commercial Properties</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-column" aria-label="Company">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Enquire Now</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-column footer-contact">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <a class="footer-contact-link" href="tel:+917758973133">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.7l1.3 4.1-1.8 1.8a15 15 0 0 0 5.8 5.8l1.8-1.8 4.1 1.3v2.7a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+                                <span>+91 77589 73133</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer-contact-link" href="tel:+919619145043">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.7l1.3 4.1-1.8 1.8a15 15 0 0 0 5.8 5.8l1.8-1.8 4.1 1.3v2.7a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+                                <span>+91 96191 45043</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer-contact-link" href="https://wa.me/917758973133" target="_blank" rel="noopener">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 9.5c.4 1.3 1.6 2.5 2.9 2.9"/></svg>
+                                <span>WhatsApp 77589 73133</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer-contact-link" href="https://wa.me/919619145043" target="_blank" rel="noopener">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 9.5c.4 1.3 1.6 2.5 2.9 2.9"/></svg>
+                                <span>WhatsApp 96191 45043</span>
+                            </a>
+                        </li>
+                        <li>
+                            <span class="footer-contact-link footer-location">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+                                <span>Mumbai, Maharashtra</span>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-meta">
+                    <p>© <span data-year>2026</span> KanishQ Realty. All rights reserved.</p>
+                    <a class="footer-social-link" href="https://www.instagram.com/kanishq_realty_?knvt=MWhmc3Azbjl0MTcyZg%3D%3D" target="_blank" rel="noopener" aria-label="KanishQ Realty on Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Open LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9v10M5 5.5v.1M10 19v-6.1c0-2.2 1.2-3.4 3.1-3.4s2.9 1.2 2.9 3.4V19M10 10v9M3 3h18v18H3z"/></svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Open YouTube">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 7.5a2.5 2.5 0 0 0-1.8-1.8C17.6 5.3 12 5.3 12 5.3s-5.6 0-7.2.4A2.5 2.5 0 0 0 3 7.5a26 26 0 0 0-.4 4.5A26 26 0 0 0 3 16.5a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.2.4 7.2.4s5.6 0 7.2-.4a2.5 2.5 0 0 0 1.8-1.8 26 26 0 0 0 .4-4.5 26 26 0 0 0-.4-4.5Z"/><path d="m10 9 5 3-5 3z"/></svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Open Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.2 20v-7h2.5l.4-3h-2.9V8.1c0-.9.3-1.5 1.5-1.5h1.5V3.9c-.3 0-1.2-.1-2.3-.1-2.4 0-4 1.5-4 4.1V10H8.3v3h2.6v7"/></svg>
+                    </a>
+                </div>
+                <p>Listings and statistics shown on this website are illustrative samples until verified inventory is supplied. Contact details, credentials and prices must be verified before publishing.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/floorplan-gate.js"></script>
+    <script src="js/listings.js"></script>
+    <script src="js/cms-project.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/interactive-effects.js"></script>
+    <script src="js/cms-site.js"></script>
+</body>
+</html>

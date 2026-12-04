@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Properties in Mumbai — KanishQ Realty</title>
+    <meta name="description" content="Exclusive villas, penthouses and high-end residences in Mumbai (sample collection).">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/kanishq-mark.svg">
+
+    <!-- Fonts: Montserrat (headings) + Inter (body). Falls back to system fonts if offline. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/interactive-effects.css">
+</head>
+<body>
+
+    <!-- ================= SITE HEADER ================= -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <!-- Brand / logo -->
+            <a class="brand" href="index.html" aria-label="KanishQ Realty — home">
+                <img src="assets/logo/kanishq-mark.svg" alt="" width="42" height="42">
+                <span class="brand-text">
+                    <span class="brand-name">KANISHQ</span>
+                    <span class="brand-sub">REALTY</span>
+                </span>
+            </a>
+
+            <!-- Mobile menu button -->
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-menu">☰</button>
+
+            <!-- Navigation -->
+            <nav class="main-navigation" id="main-menu" aria-label="Main navigation">
+                <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="luxury.html">Luxury</a></li>
+                        <li><a href="commercial.html">Commercial</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary btn-small" href="contact.html">Enquire</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ================= LUXURY HERO ================= -->
+        <section class="luxury-hero">
+            <div class="banner-bg">
+                <picture class="responsive-image">
+                    <source media="(max-width: 767px)" srcset="assets/images/luxury-villa-juhu-mobile.webp">
+                    <img src="assets/images/luxury-villa-juhu.jpg" alt="Premium contemporary villa with glass walls, pool and warm orange lighting">
+                </picture>
+            </div>
+            <div class="container">
+                <span class="eyebrow">The Collection</span>
+                <h1>Luxury Properties</h1>
+                <p>Exclusive villas, penthouses &amp; high-end residences.</p>
+
+                <!-- Three compact glass metric cards (illustrative) -->
+                <div class="metric-row">
+                    <div class="metric-card glass">
+                        <span class="metric-value">50+*</span>
+                        <span class="metric-label">Luxury Listings</span>
+                    </div>
+                    <div class="metric-card glass">
+                        <span class="metric-value">₹5 Cr+*</span>
+                        <span class="metric-label">Starting From</span>
+                    </div>
+                    <div class="metric-card glass">
+                        <span class="metric-value">Prime*</span>
+                        <span class="metric-label">Locations</span>
+                    </div>
+                </div>
+                <p class="demo-note" style="margin-top:12px">*Illustrative figures until verified.</p>
+            </div>
+        </section>
+
+        <!-- ================= FEATURED STRIP ================= -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">Signature homes</span>
+                        <h2>Featured Residences</h2>
+                    </div>
+                </div>
+                <div class="luxury-strip-wrap">
+                    <button class="strip-arrow prev" type="button" aria-label="Previous">‹</button>
+                    <div class="luxury-strip" id="luxury-strip"></div>
+                    <button class="strip-arrow next" type="button" aria-label="Next">›</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= LUXURY PROPERTY COLLECTION ================= -->
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">Gallery</span>
+                        <h2>Luxury Property Collection</h2>
+                        <p>Villas, penthouses, premium residences and high-end apartments.</p>
+                    </div>
+                    <strong id="results-count" aria-live="polite"></strong>
+                </div>
+
+                <!-- Type chips -->
+                <div class="type-chips" role="group" aria-label="Filter by property type">
+                    <button type="button" class="chip is-active" data-filter-chip="type" data-value="">All</button>
+                    <button type="button" class="chip" data-filter-chip="type" data-value="Villa">Luxury Villas</button>
+                    <button type="button" class="chip" data-filter-chip="type" data-value="Penthouse">Penthouses</button>
+                    <button type="button" class="chip" data-filter-chip="type" data-value="Premium Residence">Premium Residences</button>
+                    <button type="button" class="chip" data-filter-chip="type" data-value="High-end Apartment">High-end Apartments</button>
+                </div>
+
+                <div class="luxury-grid" id="listing-grid" data-category="luxury"></div>
+                <p class="demo-note" style="margin-top:20px">Sample listings for demonstration — not available inventory.</p>
+            </div>
+        </section>
+
+        <!-- ================= CTA ================= -->
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="cta-band glass">
+                    <h2>Looking for something exclusive?</h2>
+                    <p>Tell us what you need and our team will get in touch.</p>
+                    <a class="btn btn-primary" href="contact.html">Enquire Now</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= SITE FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <section class="footer-brand">
+                    <a class="brand footer-logo" href="index.html" aria-label="KanishQ Realty home">
+                        <img src="assets/logo/kanishq-mark.svg" alt="" width="42" height="42">
+                        <span class="brand-text">
+                            <span class="brand-name">KANISHQ</span>
+                            <span class="brand-sub">REALTY</span>
+                        </span>
+                    </a>
+                    <p class="footer-description">A Mumbai real-estate consultancy for premium properties and honest guidance.</p>
+                    <nav class="footer-categories" aria-label="Property categories">
+                        <a class="footer-category" href="buy.html" aria-label="Buy properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg>
+                            <span>Buy</span>
+                        </a>
+                        <a class="footer-category" href="rent.html" aria-label="Rent properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7.5" cy="15.5" r="4.25"/><path d="m10.5 12.5 8-8 2.5 2.5-2.5 2.5 2 2-2 2-2-2-4.5 4.5"/></svg>
+                            <span>Rent</span>
+                        </a>
+                        <a class="footer-category" href="luxury.html" aria-label="Luxury properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 8 3.5-4h11L21 8l-9 12L3 8ZM3 8h18M10 4 8.5 8 12 20l3.5-12L14 4"/></svg>
+                            <span>Luxury</span>
+                        </a>
+                        <a class="footer-category" href="commercial.html" aria-label="Commercial properties">
+                            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5l8-2v18M12 9h8v12M2 21h20M7 7h2M7 11h2M7 15h2M15 12h2M15 16h2"/></svg>
+                            <span>Commercial</span>
+                        </a>
+                    </nav>
+                </section>
+
+                <nav class="footer-column" aria-label="Explore">
+                    <h4>Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="buy.html">Buy Properties</a></li>
+                        <li><a href="rent.html">Rent Properties</a></li>
+                        <li><a href="luxury.html">Luxury Properties</a></li>
+                        <li><a href="commercial.html">Commercial Properties</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-column" aria-label="Company">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Enquire Now</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-column footer-contact">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <a class="footer-contact-link" href="tel:+917758973133">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.7l1.3 4.1-1.8 1.8a15 15 0 0 0 5.8 5.8l1.8-1.8 4.1 1.3v2.7a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+                                <span>+91 77589 73133</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer-contact-link" href="tel:+919619145043">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.7l1.3 4.1-1.8 1.8a15 15 0 0 0 5.8 5.8l1.8-1.8 4.1 1.3v2.7a2 2 0 0 1-2.2 2A16.3 16.3 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+                                <span>+91 96191 45043</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer-contact-link" href="https://wa.me/917758973133" target="_blank" rel="noopener">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 9.5c.4 1.3 1.6 2.5 2.9 2.9"/></svg>
+                                <span>WhatsApp 77589 73133</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer-contact-link" href="https://wa.me/919619145043" target="_blank" rel="noopener">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 9.5c.4 1.3 1.6 2.5 2.9 2.9"/></svg>
+                                <span>WhatsApp 96191 45043</span>
+                            </a>
+                        </li>
+                        <li>
+                            <span class="footer-contact-link footer-location">
+                                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+                                <span>Mumbai, Maharashtra</span>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-meta">
+                    <p>© <span data-year>2026</span> KanishQ Realty. All rights reserved.</p>
+                    <a class="footer-social-link" href="https://www.instagram.com/kanishq_realty_?knvt=MWhmc3Azbjl0MTcyZg%3D%3D" target="_blank" rel="noopener" aria-label="KanishQ Realty on Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Open LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9v10M5 5.5v.1M10 19v-6.1c0-2.2 1.2-3.4 3.1-3.4s2.9 1.2 2.9 3.4V19M10 10v9M3 3h18v18H3z"/></svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Open YouTube">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 7.5a2.5 2.5 0 0 0-1.8-1.8C17.6 5.3 12 5.3 12 5.3s-5.6 0-7.2.4A2.5 2.5 0 0 0 3 7.5a26 26 0 0 0-.4 4.5A26 26 0 0 0 3 16.5a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.2.4 7.2.4s5.6 0 7.2-.4a2.5 2.5 0 0 0 1.8-1.8 26 26 0 0 0 .4-4.5 26 26 0 0 0-.4-4.5Z"/><path d="m10 9 5 3-5 3z"/></svg>
+                    </a>
+                    <a class="footer-social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Open Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.2 20v-7h2.5l.4-3h-2.9V8.1c0-.9.3-1.5 1.5-1.5h1.5V3.9c-.3 0-1.2-.1-2.3-.1-2.4 0-4 1.5-4 4.1V10H8.3v3h2.6v7"/></svg>
+                    </a>
+                </div>
+                <p>Listings and statistics shown on this website are illustrative samples until verified inventory is supplied. Contact details, credentials and prices must be verified before publishing.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/listings.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/interactive-effects.js"></script>
+    <script src="js/cms-site.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1a5"/><stop offset=".28" stop-color="#e6b84a"/><stop offset=".62" stop-color="#b87916"/><stop offset="1" stop-color="#f7d879"/>
+    </linearGradient>
+    <linearGradient id="darkgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4cf65"/><stop offset="1" stop-color="#b87916"/></linearGradient>
+  </defs>
+  <!-- Architectural roof mark -->
+  <g transform="translate(130 70)">
+    <path d="M110 350 L480 90 L850 350 L760 350 L480 155 L200 350 Z" fill="url(#gold)"/>
+    <path d="M480 90 L480 155 L760 350 L850 350 Z" fill="#b87916" opacity=".18"/>
+    <path d="M680 185 L780 185 L780 350 L680 350 Z" fill="#f7f7f7"/>
+    <path d="M680 185 L780 185 L780 350 L680 350 Z" fill="url(#gold)" opacity=".13"/>
+    <g fill="url(#gold)">
+      <rect x="420" y="255" width="58" height="58"/><rect x="500" y="255" width="58" height="58"/>
+      <rect x="420" y="335" width="58" height="58"/><rect x="500" y="335" width="58" height="58"/>
+    </g>
+  </g>
+  <!-- Wordmark -->
+  <text x="600" y="570" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" letter-spacing="-3" fill="#f5f5f5">KANISHQ</text>
+  <g fill="url(#gold)"><rect x="140" y="660" width="145" height="12" rx="6"/><rect x="915" y="660" width="145" height="12" rx="6"/></g>
+  <text x="600" y="690" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="82" letter-spacing="30" fill="#f2f2f2">REALTY</text>
+</svg>

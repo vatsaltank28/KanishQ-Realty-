@@ -1,0 +1,426 @@
+.floorplan-gate {
+    min-width: 0;
+    color: var(--color-silver);
+}
+
+.floorplan-gate [hidden],
+.floorplan-unlock-dialog [hidden] {
+    display: none !important;
+}
+
+.floorplan-gate-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.8fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.floorplan-gate-viewer {
+    position: relative;
+    min-width: 0;
+    min-height: 360px;
+    overflow: hidden;
+    border: 1px solid rgba(220, 231, 241, 0.2);
+    border-radius: var(--radius-lg);
+    background: #0c1928;
+    box-shadow: var(--shadow-card);
+}
+
+.floorplan-gate-placeholder,
+.floorplan-gate-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.floorplan-gate-placeholder {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 35%, rgba(111, 149, 180, 0.24), transparent 58%),
+        linear-gradient(135deg, #14283d, #0b1725);
+}
+
+.floorplan-gate-placeholder-art {
+    display: grid;
+    width: 70%;
+    height: 72%;
+    align-content: center;
+    justify-items: center;
+    gap: 14px;
+    border: 1px solid rgba(218, 228, 238, 0.3);
+    background:
+        linear-gradient(90deg, transparent 49.7%, rgba(218, 228, 238, 0.24) 50%, transparent 50.3%),
+        linear-gradient(0deg, transparent 49.7%, rgba(218, 228, 238, 0.24) 50%, transparent 50.3%),
+        repeating-linear-gradient(45deg, rgba(218, 228, 238, 0.045) 0 1px, transparent 1px 15px),
+        rgba(255, 255, 255, 0.035);
+    filter: blur(5px);
+    transform: rotate(-2deg);
+}
+
+.floorplan-gate-placeholder-art span {
+    color: rgba(235, 241, 247, 0.8);
+    font-family: var(--font-heading);
+    font-size: clamp(1.05rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.floorplan-gate-frame {
+    z-index: 1;
+    border: 0;
+    background: #fff;
+}
+
+.floorplan-gate-locked-overlay {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 11px;
+    padding: clamp(20px, 4vw, 38px);
+    background: rgba(9, 21, 34, 0.63);
+    backdrop-filter: blur(12px);
+    text-align: center;
+}
+
+.floorplan-gate-lock-icon {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border: 1px solid rgba(255, 193, 132, 0.55);
+    border-radius: 50%;
+    color: #ffc184;
+    background: rgba(247, 127, 30, 0.14);
+    box-shadow: 0 0 26px rgba(247, 127, 30, 0.15);
+}
+
+.floorplan-gate-lock-icon svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+}
+
+.floorplan-gate-locked-overlay h3,
+.floorplan-gate-sidebar h3 {
+    margin: 0;
+    color: var(--color-white);
+    font-family: var(--font-heading);
+    font-size: clamp(1.2rem, 2.3vw, 1.7rem);
+}
+
+.floorplan-gate-locked-overlay p,
+.floorplan-gate-sidebar p {
+    max-width: 440px;
+    margin: 0;
+    color: rgba(235, 241, 247, 0.86);
+    font-size: 0.91rem;
+    line-height: 1.6;
+}
+
+.floorplan-gate-unlock-button {
+    min-height: 46px;
+    margin-top: 5px;
+}
+
+.floorplan-gate-sidebar {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 13px;
+    padding: clamp(20px, 3vw, 30px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    background: var(--glass-bg);
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: var(--glass-blur);
+}
+
+.floorplan-gate-kicker {
+    color: #ffc184;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.floorplan-gate-document-list {
+    display: grid;
+    width: 100%;
+    gap: 9px;
+    margin: 3px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.floorplan-gate-document-list li {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(220, 231, 241, 0.13);
+    font-size: 0.84rem;
+}
+
+.floorplan-gate-document-name {
+    overflow-wrap: anywhere;
+}
+
+.floorplan-gate-document-state {
+    flex: 0 0 auto;
+    color: #ffc184;
+    font-size: 0.8rem;
+}
+
+.floorplan-gate-document-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.floorplan-gate-document-actions a {
+    min-height: 38px;
+    padding: 8px 13px;
+    font-size: 0.82rem;
+}
+
+.floorplan-gate-success,
+.floorplan-gate-error {
+    width: 100%;
+    margin: 0;
+    padding: 11px 13px;
+    border-radius: var(--radius-sm);
+    font-size: 0.88rem;
+}
+
+.floorplan-gate-success {
+    border: 1px solid rgba(95, 211, 154, 0.5);
+    color: #82e2b2;
+    background: rgba(95, 211, 154, 0.1);
+}
+
+.floorplan-gate-error {
+    border: 1px solid rgba(255, 123, 107, 0.5);
+    color: #ffaaa0;
+    background: rgba(255, 123, 107, 0.09);
+}
+
+.floorplan-gate-unavailable {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 20px;
+    border: 1px solid rgba(220, 231, 241, 0.16);
+    border-radius: var(--radius-md);
+    color: rgba(235, 241, 247, 0.86);
+    background: rgba(255, 255, 255, 0.045);
+    line-height: 1.6;
+}
+
+.floorplan-gate-unavailable strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #ffc184;
+}
+
+.floorplan-unlock-dialog {
+    width: min(560px, calc(100vw - 28px));
+    max-width: none;
+    max-height: min(760px, calc(100dvh - 28px));
+    overflow: auto;
+    padding: 0;
+    border: 1px solid rgba(220, 231, 241, 0.24);
+    border-radius: var(--radius-lg);
+    color: var(--color-silver);
+    background: linear-gradient(145deg, #172b41, #0e1c2c 72%);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+
+.floorplan-unlock-dialog::backdrop {
+    background: rgba(3, 10, 18, 0.78);
+    backdrop-filter: blur(7px);
+}
+
+.floorplan-unlock-dialog-inner {
+    padding: clamp(22px, 5vw, 36px);
+}
+
+.floorplan-unlock-dialog-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.floorplan-unlock-dialog-header h2 {
+    margin: 5px 0 0;
+    color: var(--color-white);
+    font-family: var(--font-heading);
+    font-size: clamp(1.45rem, 5vw, 1.9rem);
+}
+
+.floorplan-dialog-close {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid rgba(220, 231, 241, 0.22);
+    border-radius: 50%;
+    color: var(--color-white);
+    background: rgba(255, 255, 255, 0.07);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.floorplan-unlock-dialog > .floorplan-unlock-dialog-inner > p {
+    margin: 0 0 18px;
+    color: rgba(207, 217, 227, 0.84);
+    line-height: 1.6;
+}
+
+.floorplan-unlock-form .form-field {
+    margin-bottom: 13px;
+}
+
+.floorplan-unlock-form .input {
+    min-height: 48px;
+}
+
+.floorplan-unlock-form .floorplan-consent-row {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr);
+    align-items: start;
+    gap: 10px;
+    margin: 13px 0 5px;
+}
+
+.floorplan-consent-row input {
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+    accent-color: var(--color-orange);
+}
+
+.floorplan-consent-row label {
+    color: rgba(235, 241, 247, 0.9);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.floorplan-privacy-note {
+    margin: 8px 0 16px;
+    color: rgba(207, 217, 227, 0.65);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.floorplan-unlock-form [aria-invalid="true"] {
+    border-color: var(--color-error);
+}
+
+.floorplan-unlock-submit {
+    width: 100%;
+    min-height: 50px;
+}
+
+.floorplan-unlock-submit:disabled {
+    cursor: wait;
+    opacity: 0.72;
+}
+
+.floorplan-dialog-message {
+    min-height: 1.2em;
+    margin: 10px 0 0;
+    color: #ffaaa0;
+    font-size: 0.86rem;
+}
+
+.floorplan-dialog-success {
+    display: grid;
+    justify-items: start;
+    gap: 15px;
+}
+
+.floorplan-dialog-success h3 {
+    margin: 0;
+    color: #82e2b2;
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+}
+
+.floorplan-dialog-success p {
+    margin: 0;
+    line-height: 1.55;
+}
+
+.floorplan-honeypot {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+}
+
+@media (max-width: 850px) {
+    .floorplan-gate-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .floorplan-gate-viewer {
+        min-height: 390px;
+    }
+
+    .floorplan-gate-sidebar {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .floorplan-gate-viewer {
+        min-height: 350px;
+    }
+
+    .floorplan-gate-locked-overlay {
+        gap: 9px;
+        padding: 18px;
+    }
+
+    .floorplan-gate-locked-overlay p,
+    .floorplan-gate-sidebar p {
+        font-size: 0.84rem;
+    }
+
+    .floorplan-gate-sidebar {
+        padding: 18px;
+    }
+
+    .floorplan-unlock-dialog-inner {
+        padding: 22px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .floorplan-gate-viewer {
+        min-height: 320px;
+    }
+
+    .floorplan-gate-document-list li {
+        align-items: flex-start;
+    }
+}

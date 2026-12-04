@@ -1,0 +1,41 @@
+# OS / editor junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Secrets and environment
+.env
+.env.*
+
+# Dependencies (installed with `npm install`)
+node_modules/
+# Stray vendored copy of a dependency; npm installs it into node_modules
+/streamsearch/
+
+# Private runtime data: database, leads, protected documents (live outside the repo)
+server/data/
+*.sqlite
+*.sqlite-*
+private-documents/
+
+# Admin uploads are runtime content (stored on the server, not in git)
+assets/uploads/
+
+# Source originals not used by any page (optimized copies are in assets/images/pearl-providence/)
+assets/images/exterior-street-day.*
+assets/images/exterior-street-night.*
+assets/images/interior-design-reference.*
+assets/images/jogging-track.*
+assets/images/residence-gallery-0*.*
+# Unused placeholder illustrations
+assets/images/about-office.svg
+assets/images/interior-[123].svg
+assets/images/penthouse-[12].svg
+assets/images/skyline-2.svg
+assets/images/tower-[123].svg
+assets/images/villa-[123].svg
+# Replaced by the .webp versions
+assets/images/*-mobile.svg
+
+# Unused leftover (site uses assets/images/footer/footer-bg.webp)
+/assets/footer/

@@ -1,0 +1,19 @@
+{
+  "name": "kanishq-realty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KanishQ Realty website with private floor-plan lead capture",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "status": "node -e \"fetch('http://127.0.0.1:5501/api/health').then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>console.log('KanishQ server healthy:',t)).catch(e=>{console.error('KanishQ server is not reachable on port 5501');process.exit(1)})\"",
+    "test": "node --test",
+    "leads:list": "node server/list-leads.js",
+    "admin:create": "node server/create-admin.js"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0"
+  }
+}

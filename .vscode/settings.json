@@ -1,0 +1,20 @@
+
+{
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    ".git/**",
+    "**/.env*",
+    "**/server/**",
+    "**/private-documents/**",
+    "**/*.sqlite",
+    "**/*.sqlite-*"
+  ],
+  "liveServer.settings.host": "127.0.0.1",
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.useWebExt": true,
+  "liveServer.settings.proxy": {
+    "enable": true,
+    "baseUri": "/api/",
+    "proxyUri": "http://127.0.0.1:5501/api/"
+  }
+}

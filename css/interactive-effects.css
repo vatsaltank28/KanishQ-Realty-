@@ -1,0 +1,178 @@
+.hero-bg.interactive-background--active,
+.banner-bg.interactive-background--active {
+    --interactive-background-zoom: 1.032;
+}
+
+.hero-bg img.interactive-background--active,
+.banner-bg img.interactive-background--active {
+    transform-origin: center;
+    will-change: transform, filter;
+    animation: interactive-background-image 1450ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+}
+
+.interactive-background__effects {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+    mix-blend-mode: screen;
+}
+
+.interactive-background__effects.is-active {
+    opacity: 1;
+}
+
+.interactive-background__effects > span {
+    position: absolute;
+    pointer-events: none;
+}
+
+.interactive-background__glow {
+    inset: -12%;
+    background:
+        radial-gradient(ellipse at 68% 48%, rgba(255, 211, 135, 0.34) 0%, rgba(255, 192, 101, 0.13) 25%, transparent 58%),
+        radial-gradient(ellipse at 28% 72%, rgba(109, 168, 219, 0.16) 0%, transparent 48%);
+    opacity: 0;
+}
+
+.interactive-background__effects.is-active .interactive-background__glow {
+        animation: interactive-background-glow 1450ms ease-out both;
+}
+
+.interactive-background__light-sweep {
+    top: -45%;
+    bottom: -45%;
+    left: -68%;
+    width: 58%;
+    background: linear-gradient(
+        100deg,
+        transparent 0%,
+        rgba(255, 197, 100, 0.05) 28%,
+        rgba(255, 225, 172, 0.24) 48%,
+        rgba(255, 190, 83, 0.12) 62%,
+        transparent 100%
+    );
+    filter: blur(20px);
+    opacity: 0;
+    transform: skewX(-14deg);
+}
+
+.interactive-background__effects.is-active .interactive-background__light-sweep {
+    animation: interactive-background-sweep 1400ms cubic-bezier(0.18, 0.58, 0.25, 1) both;
+}
+
+.interactive-background__dust {
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 18% 68%, rgba(255, 231, 184, 0.62) 0 1px, transparent 2px),
+        radial-gradient(circle at 39% 37%, rgba(255, 207, 123, 0.48) 0 1px, transparent 2px),
+        radial-gradient(circle at 63% 73%, rgba(255, 238, 199, 0.52) 0 1px, transparent 2px),
+        radial-gradient(circle at 82% 29%, rgba(255, 203, 112, 0.46) 0 1px, transparent 2px),
+        radial-gradient(circle at 91% 61%, rgba(255, 233, 182, 0.42) 0 1px, transparent 2px);
+    opacity: 0;
+    filter: blur(0.4px);
+}
+
+.interactive-background__effects.is-active .interactive-background__dust {
+    animation: interactive-background-dust 1350ms ease-out both;
+}
+
+@keyframes interactive-background-image {
+    0% {
+        transform: scale(1);
+        filter: brightness(1) saturate(1);
+    }
+
+    38% {
+        transform: scale(var(--interactive-background-zoom, 1.032));
+        filter: brightness(1.09) saturate(1.04);
+    }
+
+    100% {
+        transform: scale(1);
+        filter: brightness(1) saturate(1);
+    }
+}
+
+@keyframes interactive-background-glow {
+    0% {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+
+    28% {
+        opacity: 0.86;
+    }
+
+    68% {
+        opacity: 0.42;
+        transform: scale(1.025);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.045);
+    }
+}
+
+@keyframes interactive-background-sweep {
+    0% {
+        opacity: 0;
+        transform: translateX(-34%) skewX(-14deg);
+    }
+
+    16% {
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 0.68;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(350%) skewX(-14deg);
+    }
+}
+
+@keyframes interactive-background-dust {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 7px, 0);
+    }
+
+    32% {
+        opacity: 0.72;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate3d(0, -9px, 0);
+    }
+}
+
+@media (max-width: 700px), (pointer: coarse) {
+    .hero-bg.interactive-background--active,
+    .banner-bg.interactive-background--active {
+        --interactive-background-zoom: 1.02;
+    }
+
+    .interactive-background__light-sweep {
+        filter: blur(15px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .interactive-background__effects {
+        display: none;
+    }
+
+    .hero-bg img.interactive-background--active,
+    .banner-bg img.interactive-background--active {
+        animation: none;
+        transform: none;
+        filter: none;
+    }
+}
